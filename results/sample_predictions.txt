@@ -1,0 +1,60 @@
+TEXT: I need information about the payment process. My ticket number is 78732. Please respond as soon as possible.
+ACTUAL: neutral
+PREDICTED: neutral
+
+==================================================
+
+TEXT: I need information about the payment process.
+ACTUAL: neutral
+PREDICTED: neutral
+
+==================================================
+
+TEXT: The refund process was fast and convenient. I appreciate the quick response.
+ACTUAL: positive
+PREDICTED: positive
+
+==================================================
+
+TEXT: My refund is still pending and this experience is frustrating. My ticket number is 33927.
+ACTUAL: negative
+PREDICTED: negative
+
+==================================================
+
+TEXT: Please tell me how to update my account details.
+ACTUAL: neutral
+PREDICTED: neutral
+
+==================================================
+
+TEXT: I need help finding the invoice for my last order. Please respond as soon as possible.
+ACTUAL: neutral
+PREDICTED: neutral
+
+==================================================
+
+TEXT: I am satisfied with the plan and would recommend it to others. My ticket number is 99198.
+ACTUAL: positive
+PREDICTED: positive
+
+==================================================
+
+TEXT: I want to understand the warranty terms for this product.
+ACTUAL: neutral
+PREDICTED: neutral
+
+==================================================
+
+TEXT: I need help finding the invoice for my last order.
+ACTUAL: neutral
+PREDICTED: neutral
+
+==================================================
+
+TEXT: My refund is still pending and this experience is frustrating.
+ACTUAL: negative
+PREDICTED: negative
+
+==================================================
+
